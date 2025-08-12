@@ -1,0 +1,107 @@
+::-webkit-scrollbar {
+  display: none;
+}
+
+.navbar-nav .nav-link.active {
+  color: #ffffff;
+}
+
+.border-4 {
+  border-color: hsl(332, 93%, 61%) !important;
+}
+
+.image {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.75),
+      rgba(255, 255, 255, 0.75)
+    ),
+    url(/fullstack.png);
+  background-size: 900px 800px;
+  background-position-x: center;
+  background-position-y: 200px;
+  background-repeat: no-repeat;
+}
+
+.mainNav {
+  background: #f776fc !important;
+}
+
+.table > :not(caption) > * > * {
+  background-color: transparent;
+}
+
+.table-bordered {
+  border-color: rgb(0, 0, 0);
+}
+
+.dashboard {
+  background: linear-gradient(to top right, #c6ffdd, #30e8bf);
+}
+
+.billNav {
+  background: #f587c1;
+  top: 0px;
+}
+
+.siginback {
+  background: linear-gradient(to bottom right, #feac5e, #c779d0, #fd1d1d);
+}
+
+.shadow-lg {
+  box-shadow: 0 0 15px rgb(0, 10, 3) !important;
+}
+
+.signin {
+  background: linear-gradient(to bottom, #91eae4, #86a8e7, #7f7fd5);
+}
+
+.signup {
+  background: linear-gradient(to bottom, #9abeff, #b2ff9d);
+}
+
+.outlet {
+  background-image: linear-gradient(
+      rgba(255, 255, 255, 0.75),
+      rgba(255, 255, 255, 0.75)
+    ),
+    url(/fullstack.png);
+  background-size: 200px 120px;
+  background-position: center;
+}
+
+.allBills {
+  background: linear-gradient(to bottom left, #33cc33 0%, #33cccc 100%);
+}
+
+.allBillsTable {
+  background: linear-gradient(to bottom, #ffffff 0%, #ffffcc 100%);
+}
+
+.addnewbill {
+  background: linear-gradient(to bottom, #4ac29a 0%, #bdfff3 100%);
+}
+
+.print {
+  background: linear-gradient(to bottom, #f2f0ed, #ffffff);
+}
+
+p {
+  text-align: justify;
+}
+
+a {
+  color: #2f49c0;
+  text-decoration: none;
+}
+
+a:hover {
+  color: #ff0000;
+}
+
+.aboutUs {
+  background: linear-gradient(to bottom, #f9cf8f 0%, #fcd4d4 100%);
+}
+
+.contactUs {
+  background: linear-gradient(to bottom, #ff89ba 0%, #83fcab 100%);
+}
